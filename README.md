@@ -1,6 +1,6 @@
-# Bootstrap Scaffold
+# bscode
 
-Design scaffold for building Bootstrap 5 pages with SCSS, served and live-reloaded by
+Design scaffold for building Bootstrap 5.3.* pages with SCSS, served and live-reloaded by
 [Vite+](https://viteplus.dev).
 
 The goal is to design with real Bootstrap markup and styles here, then port the
@@ -10,7 +10,7 @@ etc.).
 ## Structure
 
 ```text
-bootstrap-scaffold/
+bscode/
 ├── src/                       # Vite root
 │   ├── main.ts                # entry: Bootstrap JS/CSS, icons, SCSS
 │   ├── pages/
@@ -28,7 +28,7 @@ bootstrap-scaffold/
 ## Getting started
 
 ```bash
-npx degit niyamulahsan/bootstrap-scaffold myapp
+npx degit niyamulahsan/bscode myapp
 cd myapp
 npm install
 npm run dev
