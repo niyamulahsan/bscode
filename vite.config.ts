@@ -1,0 +1,26 @@
+import { defineConfig } from "vite-plus";
+
+export default defineConfig({
+  root: "src",
+  fmt: {},
+  lint: {
+    jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
+    rules: { "vite-plus/prefer-vite-plus-imports": "error" },
+    options: { typeAware: true, typeCheck: true },
+  },
+  server: {
+    open: "/pages/index.html",
+  },
+  optimizeDeps: {
+    entries: ["pages/**/*.html"],
+  },
+  build: {
+    outDir: "../dist",
+    emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        index: "pages/index.html",
+      },
+    },
+  },
+});
