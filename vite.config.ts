@@ -14,6 +14,20 @@ export default defineConfig({
   optimizeDeps: {
     entries: ["pages/**/*.html"],
   },
+  css: {
+    preprocessorOptions: {
+      scss: {
+        quietDeps: true,
+        silenceDeprecations: [
+          "import",
+          "if-function",
+          "global-builtin",
+          "color-functions",
+          "slash-div",
+        ],
+      },
+    },
+  },
   build: {
     outDir: "../dist",
     emptyOutDir: true,
