@@ -17,7 +17,6 @@ body {
 
 // Slightly lighter placeholder in light mode
 .form-control {
-  &::placeholder,
   &::placeholder {
     color: color-mix(in srgb, var(--app-muted) 35%, #cdcdcd 35%);
     opacity: 1;
@@ -43,4 +42,8 @@ body {
   --bs-card-border-color: var(--app-border);
   --bs-card-cap-bg: var(--app-surface-alt);
   --bs-card-cap-color: var(--app-body-color);
+}
+
+ul.dropdown-menu li:hover a {
+  background-color: color-mix(in srgb, var(--app-body-color) 8%, transparent);
 }
